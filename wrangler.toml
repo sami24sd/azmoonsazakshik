@@ -1,0 +1,10 @@
+name = "azmoonsazakshik"
+main = "src/index.js"
+compatibility_date = "2024-09-23"
+
+# فضای ذخیره‌سازی KV برای داده‌های آزمون.
+# پس از ساخت namespace با دستور زیر، مقدار id را اینجا جایگزین کنید:
+#   npx wrangler kv namespace create EXAM_KV
+[[kv_namespaces]]
+binding = "EXAM_KV"
+id = "REPLACE_WITH_YOUR_KV_NAMESPACE_ID"
